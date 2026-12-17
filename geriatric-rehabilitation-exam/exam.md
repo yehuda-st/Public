@@ -72,7 +72,7 @@ style: |
 
 # תמונה 1 — צילום כתף ימין
 
-![h:475](assets/humerus.jpg)
+![h:475](https://raw.githubusercontent.com/yehuda-st/Public/main/geriatric-rehabilitation-exam/humerus.jpg)
 
 ---
 
@@ -114,13 +114,13 @@ style: |
 
 # דף מידע 2 — טופס MMSE
 
-![h:485](assets/mmse.jpg)
+![h:485](https://raw.githubusercontent.com/yehuda-st/Public/main/geriatric-rehabilitation-exam/mmse.jpg)
 
 ---
 
 # דף מידע 2 — ציור שעון
 
-![h:470](assets/clock.jpg)
+![h:470](https://raw.githubusercontent.com/yehuda-st/Public/main/geriatric-rehabilitation-exam/clock.jpg)
 
 ---
 
